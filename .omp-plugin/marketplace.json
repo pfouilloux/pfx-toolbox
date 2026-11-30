@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "pfx-toolbox",
+  "description": "Agent tooling: technical documentation authoring and linting.",
+  "owner": {
+    "name": "Pierre Fouilloux",
+    "url": "https://github.com/pfouilloux"
+  },
+  "metadata": {
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "techwriter",
+      "description": "Author and check technical documentation — READMEs, contributor guides, code comments, rustdoc pages, ADRs — in plain prose.",
+      "source": {
+        "source": "url",
+        "url": "https://gitlab.com/pfxdev/ai/techwriter.git",
+        "ref": "main"
+      },
+      "author": {
+        "name": "Pierre Fouilloux",
+        "url": "https://github.com/pfouilloux"
+      },
+      "homepage": "https://gitlab.com/pfxdev/ai/techwriter",
+      "license": "EUPL-1.2"
+    }
+  ]
+}
